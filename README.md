@@ -144,9 +144,16 @@ See [CONTRIBUTING.md](https://github.com/Razikale365/nordic-balancing/blob/main/
 
 The code is MIT-licensed, see [LICENSE](https://github.com/Razikale365/nordic-balancing/blob/main/LICENSE).
 
-The data is not covered by that licence; it stays under each provider's own terms. Energinet,
-Svenska kraftnät and Fingrid publish under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/),
-so if you republish their data you must credit the provider.
+The data is not covered by that licence; it stays under each provider's own terms. Energinet
+(apart from the datasets below), Svenska kraftnät and Fingrid publish under
+[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), so if you republish their data you must
+credit the provider.
+
+Energinet's CC BY 4.0 licence does not cover, among others, its Imbalance Price, Day-Ahead Prices
+and Elspot Prices datasets ([terms](https://www.energidataservice.dk/terms-and-conditions)).
+`EnergiDataServiceClient().imbalance_prices()` reads Imbalance Price, including its spot price
+column, so check Energinet's terms before you republish what it returns. ENTSO-E lists imbalance
+prices among the data free to re-use under CC BY 4.0, but not day-ahead prices.
 
 This is an independent project, not affiliated with or endorsed by Energinet, Fingrid,
 Svenska kraftnät, eSett, ENTSO-E or any other data provider.
