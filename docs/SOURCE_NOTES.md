@@ -48,6 +48,10 @@ Observed 2026-10-09 unless noted; file references are under
   mFRR EAM go-live on 2025-03-04 (`examples/mfrr_transition/README.md`).
 - Trailing unpublished intervals arrive as records with a null price, not as
   missing rows (`examples/entsoe_py_comparison/REPORT.md`, section 4).
+- FI intervals often first arrive with a price of `0.0` that is replaced by the
+  settled price about two hours later: 2,140 of 4,805 quarter-hours in polls from
+  24 October to 13 December 2026, almost all starting on the hour or at a quarter
+  past. Details under "Value lifecycle" in `API_CONTRACT.md`.
 - An interval can stay unpublished for days at every source at once. In polls from
   24 October to 8 November 2026, the interval starting 2026-10-30T14:30Z was still
   missing 48 hours after it ended in all 12 zones, and at Energi Data Service, ENTSO-E
