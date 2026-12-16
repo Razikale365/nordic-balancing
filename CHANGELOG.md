@@ -4,6 +4,11 @@ All notable changes to this project. Versions follow [PEP 440](https://peps.pyth
 the public API is defined in [docs/API_CONTRACT.md](docs/API_CONTRACT.md), and any change to it
 is listed here.
 
+## Unreleased
+
+### Documentation
+- **eSett:** the FI interim price of `0.0` is documented from polls every 15 minutes between 24 October and 13 December 2026: it appeared for 2,140 of 4,805 quarter-hours, almost all starting on the hour or at a quarter past, and the settled price follows about two hours after it. Updated in the README, API contract and source notes.
+
 ## 1.2.0 — 2026-11-13
 
 Marks the one placeholder the ENTSO-E client keeps as data, adds a helper that names the
